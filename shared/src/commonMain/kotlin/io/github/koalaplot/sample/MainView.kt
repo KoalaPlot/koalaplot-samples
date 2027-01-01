@@ -55,6 +55,7 @@ private fun composeSamplesTree(): Tree<SampleContent> = Tree {
         Leaf<SampleContent>(stackedVerticalBarSampleView)
         Leaf<SampleContent>(stackedHorizontalBarSampleView)
         Leaf<SampleContent>(waterfallChartSampleView)
+        Leaf<SampleContent>(secondaryYAxisSampleView)
     }
     Branch(SampleCategory("Line & Area Charts")) {
         Leaf<SampleContent>(xyLineSampleView)
@@ -66,6 +67,7 @@ private fun composeSamplesTree(): Tree<SampleContent> = Tree {
         Leaf<SampleContent>(timeLineSampleView)
         Leaf<SampleContent>(liveTimeChartSampleView)
         Leaf<SampleContent>(xyLineChartGestureSampleView)
+        Leaf<SampleContent>(multipleYAxesSampleView)
     }
     Branch(SampleCategory("Radial/Polar Plots")) {
         Leaf<SampleContent>(radialLinePlotSample)
